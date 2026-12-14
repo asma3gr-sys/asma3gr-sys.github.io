@@ -527,7 +527,7 @@ function observe(){
   els.forEach(e=>io.observe(e));
 }
 function lists(){
-  featured.innerHTML=["mazar","dar","dawaa"].map(id=>P.find(p=>p.id===id)).filter(Boolean).map(p=>`<a class="z rv" href="#${p.id}"><div class="zi"><img loading="lazy" src="img/${p.img}.jpg" alt="${esc(p.t[1])}"></div><div class="zt"><small>${esc((p.facts&&p.facts[0]||["",""])[L()])}</small><h3>${esc(p.t[L()])}</h3><p>${esc(p.line[L()])}</p><span>${["شوف المشروع ←","View project →"][L()]}</span></div></a>`).join("");observe();
+  if(document.getElementById("featured"))featured.innerHTML=["mazar","dar","dawaa"].map(id=>P.find(p=>p.id===id)).filter(Boolean).map(p=>`<a class="z rv" href="#${p.id}"><div class="zi"><img loading="lazy" src="img/${p.img}.jpg" alt="${esc(p.t[1])}"></div><div class="zt"><small>${esc((p.facts&&p.facts[0]||["",""])[L()])}</small><h3>${esc(p.t[L()])}</h3><p>${esc(p.line[L()])}</p><span>${["شوف المشروع ←","View project →"][L()]}</span></div></a>`).join("");observe();
   allwork.innerHTML=P.map(card).join("");
   applyFilter();disableOff();
 }
